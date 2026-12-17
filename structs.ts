@@ -614,6 +614,7 @@ export interface RemoteIdsJson {
     worldart_id: number;
     worldart_type?: "animation" | "cinema";
     shikimori_id: number;
+    /** @deprecated Remove after 2027-03-18 */
     sr_id?: number;
     kp_id?: number;
     myanimelist_id?: number;
@@ -721,6 +722,7 @@ export interface IOneAnimeJson extends IOneAnimeSmallJson {
         worldart_id: number;
         worldart_type?: "animation" | "cinema";
         shikimori_id: number;
+        /** @deprecated Remove after 2027-03-18 */
         sr_id?: number;
         kp_id?: number;
         myanimelist_id?: number;
