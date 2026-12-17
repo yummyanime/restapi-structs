@@ -712,6 +712,7 @@ export interface IOneAnimeJson extends IOneAnimeSmallJson {
         counters: number;
         average: number;
 
+        /** @deprecated Remove after 2027-03-18 */
         worldart_rating?: number;
         shikimori_rating?: number;
         kp_rating?: number;
