@@ -439,14 +439,7 @@ export type IUserJsonFull = IUserJson & {
     friends?: IFriendsCounts;
 
     days_online: number;
-    counts?: {
-        1: 123;
-        2: 193;
-        3: 1242;
-        4: 123;
-        0: 123;
-        5: 123;
-    };
+    counts?: Record<0 | 1 | 2 | 3 | 4 | 5 | 6, number>;
     email?: string;
 };
 
