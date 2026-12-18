@@ -617,6 +617,7 @@ export interface RemoteIdsJson {
     /** @deprecated Remove after 2027-03-18 */
     sr_id?: number;
     kp_id?: number;
+    imdb_id?: string;
     myanimelist_id?: number;
     anilibria_alias?: string;
     anidub_id?: number;
@@ -716,6 +717,7 @@ export interface IOneAnimeJson extends IOneAnimeSmallJson {
         worldart_rating?: number;
         shikimori_rating?: number;
         kp_rating?: number;
+        imdb_rating?: number;
         myanimelist_rating?: number;
         anidub_rating?: number;
     };
@@ -726,6 +728,7 @@ export interface IOneAnimeJson extends IOneAnimeSmallJson {
         /** @deprecated Remove after 2027-03-18 */
         sr_id?: number;
         kp_id?: number;
+        imdb_id?: string;
         myanimelist_id?: number;
         anilibria_alias?: string;
         anidub_id?: number;
