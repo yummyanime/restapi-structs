@@ -288,6 +288,7 @@ export interface IAnimeFavoriteJson extends Pick<IAnimeJson, "anime_id" | "anime
 }
 
 export interface IAnimeSubJson {
+    subscription_id: number;
     player: string;
     dubbing: string;
     player_id: number;
