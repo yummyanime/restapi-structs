@@ -697,7 +697,9 @@ export interface IDirectorJson {
 }
 
 export interface IOneAnimeJson extends IOneAnimeSmallJson {
+    /** @deprecated Use source. Remove after 2027-03-18 */
     original: string;
+    source: { value: number; title: string; alias: string } | null;
     comments_count: number;
     reviews_count: number;
     other_titles: string[];
