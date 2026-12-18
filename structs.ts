@@ -816,8 +816,11 @@ export type IEditAnimeDataJson = Omit<
     dub_studios?: IEditDubStudioGroupJson[];
     creators?: ICreatorJson[];
     title_uk?: string;
+    /** @deprecated Remove after 2027-03-18 */
     alloha_episodes?: string;
+    /** @deprecated Remove after 2027-03-18 */
     alloha_season?: number;
+    /** @deprecated Remove after 2027-03-18 */
     alloha_worldart?: number;
 };
 
